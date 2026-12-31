@@ -1,0 +1,30 @@
+services:
+  litellm:
+    image: ghcr.io/berriai/litellm:main-stable
+    ports:
+      - "127.0.0.1:4000:4000"
+    environment:
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      - NLIGHT_MASTER_KEY=${NLIGHT_MASTER_KEY}
+      - DATABASE_URL=postgres://litellm:${LITELLM_DB_PASSWORD}@postgres:5432/litellm
+    volumes:
+      - ./litellm/config.yaml:/app/config.yaml
+    command: ["--config", "/app/config.yaml", "--port", "4000"]
+    depends_on:
+      - postgres
+    restart: unless-stopped
+    mem_limit: 1g
+
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      - POSTGRES_USER=litellm
+      - POSTGRES_PASSWORD=${LITELLM_DB_PASSWORD}
+      - POSTGRES_DB=litellm
+    volumes:
+      - litellm-pg:/var/lib/postgresql/data
+    restart: unless-stopped
+    mem_limit: 256m
+
+volumes:
+  litellm-pg:

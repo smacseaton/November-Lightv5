@@ -1,0 +1,1 @@
+import{t as e}from"./useQuery-DAAacS7O.js";import{M as t,P as n,n as r}from"./active-backend-context-kTVGxLwZ.js";import{t as i}from"./profiles-service.api-mq3o8q-x.js";function a(a={}){let{backend:o,orgId:s}=r();return e({queryKey:[...n.all,o.id,s],queryFn:i.listProfiles,...t,enabled:a.enabled??!0,meta:{disableToast:!0}})}export{a as t};

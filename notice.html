@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>NLight Agent Canvas — Legal Notice</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  /* Agent Canvas design tokens — mirrors loading.html / src/tailwind.css. */
+  :root {
+    --oh-background: #0b0e14; /* cool-grey-950 */
+    --oh-foreground: #eef2f7; /* cool-grey-100 */
+    --oh-muted: #a3b0c4; /* cool-grey-400 */
+    --oh-text-dim: #7e8a9e; /* cool-grey-500 */
+    --oh-text-subtle: #626d82; /* cool-grey-600 */
+    --oh-border-subtle: #383f50; /* cool-grey-800 */
+  }
+
+  html, body {
+    width: 100%; height: 100%;
+    background: var(--oh-background);
+    color: var(--oh-foreground);
+    font-family:
+      -apple-system, "SF Pro", BlinkMacSystemFont, "Segoe UI", "Roboto",
+      "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+      "Helvetica Neue", sans-serif;
+  }
+
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+  }
+
+  .notice {
+    max-width: 760px;
+    text-align: center;
+  }
+
+  /* ── Primary statement: prominent, fairly large ── */
+  .notice h1 {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin-bottom: 24px;
+  }
+
+  .notice .statement {
+    font-size: 22px;
+    line-height: 1.6;
+    color: var(--oh-muted);
+  }
+
+  .notice .statement strong {
+    color: var(--oh-foreground);
+    font-weight: 600;
+  }
+
+  .notice .divider {
+    width: 120px;
+    height: 1px;
+    background: var(--oh-border-subtle);
+    margin: 36px auto;
+  }
+
+  /* ── Secondary statement: same content, single paragraph, small type ── */
+  .notice .compact {
+    font-size: 8px;
+    line-height: 1.4;
+    color: var(--oh-text-subtle);
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+  }
+
+  /* ── Acknowledgement: smallest-legible legal print ── */
+  .notice .acknowledgement {
+    font-size: 8px;
+    line-height: 1.4;
+    color: var(--oh-text-subtle);
+    letter-spacing: 0.005em;
+    text-align: center;
+  }
+
+  /* ── About links ── */
+  .notice .links {
+    margin-top: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .notice .link-item {
+    font-size: 13px;
+    color: var(--oh-muted);
+  }
+
+  .notice .link-item a {
+    color: var(--oh-foreground);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .notice .link-item a:hover {
+    text-decoration: underline;
+  }
+
+  .notice .link-item .link-desc {
+    display: block;
+    font-size: 11px;
+    color: var(--oh-text-dim);
+    margin-top: 2px;
+  }
+</style>
+</head>
+<body>
+  <div class="notice">
+    <h1>NLight Agent Canvas</h1>
+    <p class="statement">
+      Copyright &copy; 2026 <strong>Exon Software Solutions</strong><br />
+      Developed under <strong>Ledger-Driven Development (LDD)</strong><br />
+      All rights reserved.
+    </p>
+
+    <div class="divider"></div>
+
+    <p class="compact">
+      NLight Agent Canvas — Copyright &copy; 2026 Exon Software Solutions.
+      Developed under Ledger-Driven Development (LDD). All rights reserved.
+    </p>
+
+    <p class="acknowledgement">
+      This product — including its Ledger-Driven Development artifact
+      system, the <code>.nlight</code> persistence architecture, the central
+      LiteLLM key lifecycle and metering integration, its branding, and
+      every behavioral departure from upstream — is the proprietary work of
+      Exon Software Solutions and is licensed, not sold. Within this work,
+      Exon acknowledges Copyright &copy; 2025 OpenHands contributors, used
+      under the MIT License, and confirms that the NLight product
+      distributed to customers does not include any code or files from the
+      <code>enterprise/</code> directory; the agent-tooling community — VS Code, VSCodium, Cursor,
+      Windsurf, Devin, OpenHands, Antigravity — whose ideas informed
+      NLight&rsquo;s design (inspiration only; no code). All components retain
+      their original licenses.
+    </p>
+
+    <div class="links">
+      <div class="link-item">
+        <a href="https://www.exonsoftware.lk" target="_blank" rel="noopener">www.exonsoftware.lk</a>
+        <span class="link-desc">Exon Software Solutions (Pvt) Ltd — Sri Lanka</span>
+      </div>
+      <div class="link-item">
+        <a href="https://zenodo.org/records/23218617" target="_blank" rel="noopener">White Paper</a>
+        <span class="link-desc">NLight Agent Canvas is the reference implementation of the
+        Ledger-Driven Development (LDD) methodology described in this paper —
+        specification, database design, decisions, corrective actions and
+        verified deployment state evolving together as a single auditable
+        record.</span>
+      </div>
+      <div class="link-item">
+        <a href="https://www.fullstackaiengineer.com/" target="_blank" rel="noopener">www.fullstackaiengineer.com</a>
+        <span class="link-desc">Full Stack AI Engineer — the career path built to survive the
+        AI era. Where the industry is heading: Software Developer &rarr; Full
+        Stack Software Developer &rarr; Full Stack AI Developer &middot;
+        Software Engineer &rarr; Full Stack Software Engineer &rarr; Full Stack
+        AI Engineer &middot; Software Architect &rarr; Full Stack AI Architect.<br />
+        Download NLight Agent Canvas.</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

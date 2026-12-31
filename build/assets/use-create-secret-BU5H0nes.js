@@ -1,0 +1,1 @@
+import{v as e}from"./form-control-classes-Bz_FjE4U.js";import{t}from"./secrets-service-D4kR1YNC.js";var n=()=>e({mutationFn:({name:e,value:n,description:r})=>t.createSecret(e,n,r)});export{n as t};

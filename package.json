@@ -1,0 +1,7 @@
+{
+  "name": "nlight",
+  "productName": "NLight Agent Canvas v5",
+  "version": "5.0.2",
+  "private": true,
+  "main": "main.mjs"
+}
